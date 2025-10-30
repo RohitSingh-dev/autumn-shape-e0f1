@@ -9,7 +9,12 @@
 	"compatibility_date": "2025-08-26",
 	"observability": {
 		"enabled": true
-	}
+	},
+
+	// 👇 Same as [ai] binding in wrangler.toml
+	"ai": {
+    	"binding": "AI"
+  	},
 	/**
 	 * Smart Placement
 	 * Docs: https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
